@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repository": "TypeDreamMoon/DreamDynamicWorld",
-  "branch": "dev",
+  "branch": "main",
   "tool": "0.3.2",
   "stripLeadingTitle": true,
   "titleSource": "plugin",

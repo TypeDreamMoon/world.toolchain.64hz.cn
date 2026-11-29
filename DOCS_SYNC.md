@@ -2,11 +2,11 @@
 
 本站对应插件仓库 `TypeDreamMoon/DreamDynamicWorld`。插件仓库保存英文原文、`Docs/zh-CN/` 中文和对齐表 `Docs/zh-CN/.align/`；本站只同步已经合并的双语内容并部署，不调用 AI，也不向插件开 PR。同步代码在共用工具 [dreamdocs](https://github.com/TypeDreamMoon/dreamdocs) 里，版本由 `docs-sync/config.json` 的 `tool` 字段指定，同步和部署工作流按这个版本检出它。
 
-插件的发布分支是 `dev`（`docs-sync/config.json` 的 `branch`）：插件 `dev` 上 `Docs/` 的改动触发同步。
+插件的发布分支是 `main`（`docs-sync/config.json` 的 `branch`）：插件 `main` 上 `Docs/` 的改动触发同步。
 
 ## 流程
 
-1. 在插件仓库修改英文，用 `dreamdocs translate` 更新中文（见插件 `Docs/README.md`），一起审阅、合并到 `dev`。
+1. 在插件仓库修改英文，用 `dreamdocs translate` 更新中文（见插件 `Docs/README.md`），一起审阅、合并到 `main`。
 2. 插件的 `Notify documentation site` 把仓库名和提交 SHA 发给本站。
 3. 本站 `Sync plugin documentation` 检出该提交和 dreamdocs，生成英文和中文页面及版本记录，做类型检查、构建和链接检查，通过后只提交生成的页面和记录，然后部署。
 4. 中文落后于英文的页面照常发布原有中文，页首提示「原文已更新」和待更新的段数；没有核对过的中文提示「本页待核对」。

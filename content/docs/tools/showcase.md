@@ -79,4 +79,4 @@ description: "展示关卡、玩法展示，以及每个子系统的测试关卡
 
 ## 云体积测试关卡 [#cloud-volume-test-level]
 
-`/DreamDynamicWorld/Cloud/Maps/Lvl_DreamCloudVolumeTest`（`-run=DreamDynamicWorldSetup -CloudTestMap`）：云体积的三种外观并排展示——一个盒子、一个球体和一个合并网格；一朵带隧道的卡通云和一朵可飞入并雕琢的写实云；以及高处一座绘制出的城堡；参见 [云体积](/docs/sky/cloud-volumes)。
+`/DreamDynamicWorld/Cloud/Maps/Lvl_DreamCloudVolumeTest`（`-run=DreamDynamicWorldSetup -CloudTestMap`）：云体积的三种外观并排展示——一个盒子、一个球体和一个合并网格；一朵带隧道的卡通云和一朵可飞入并雕琢的写实云；以及高处一座绘制出的城堡；参见 [云体积](/en/docs/sky/cloud-volumes#test-level)。
