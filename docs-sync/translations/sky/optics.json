@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "fb2f72481bcd7134cdd8b9c8939584b85b296e1ed15ea20f9ab000761febb85e",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/sky/optics.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "146e871b208d",
+      "translationHash": "e24de314e4dedf569b2465dba3917e6be82070ab602fb68fa0a6dc5af05c0536"
+    }
+  ],
+  "translationFile": "content/docs/sky/optics.md",
+  "translationHash": "0121bfee5a3a7b4c517bee9ea5887509308c8efb6c8373655745490f94460d54"
+}

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "88139f0221eca1ecf67f9ea0faf109fbcd8343bc03e2e52264d7fbc7ac3b9e97",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/sky/index.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "379fab225295",
+      "translationHash": "5c619e3ae301a42d97af18de6f989aa375fd94e139f1f5e42e28812bf59fdb4f"
+    }
+  ],
+  "translationFile": "content/docs/sky/index.md",
+  "translationHash": "b2b1016f0b4be15674c1c394a389859fcd368e8963fb2cd6a27c0309f53f855f"
+}

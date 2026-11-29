@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "4af506ac489d3c4389fc043c33796fdb963d1510711a8a7a16da7acf82657a07",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/sequencer.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "e47aa5cd032a",
+      "translationHash": "06d0feb49bc50ee72550ac7304e806e9f9f18954b09ef5f0a938b14378059922"
+    }
+  ],
+  "translationFile": "content/docs/world/sequencer.md",
+  "translationHash": "437a4d68039a85123daa95f8debc8aed901a03879c88eb955de7213927c07eb8"
+}

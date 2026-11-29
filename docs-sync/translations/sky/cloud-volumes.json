@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "3ddeb27c85af5b4836c1f628befee82120f3d5fabe35904fe0bbf478ade3222a",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/sky/cloud-volumes.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "54d089ff2eb0",
+      "translationHash": "cb7c68b48cb61d74e3a4aab9ab6d7a62d1f5d1fc67b35a3f1367c8a8c58a9c74"
+    }
+  ],
+  "translationFile": "content/docs/sky/cloud-volumes.md",
+  "translationHash": "cb7c68b48cb61d74e3a4aab9ab6d7a62d1f5d1fc67b35a3f1367c8a8c58a9c74"
+}

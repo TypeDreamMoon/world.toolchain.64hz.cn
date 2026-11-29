@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "90402c161e2597b5c20847b2c30f12bdd2be52ac5f4d4c99865a8e0b65331fd8",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/weather/storms.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "39089896f980",
+      "translationHash": "37811fee021ac5f20cbfb1dcc0073beda5fd293a93b14a5fbf14bb96a8558f98"
+    }
+  ],
+  "translationFile": "content/docs/weather/storms.md",
+  "translationHash": "3e7b7b57d988124166528cc8c12e7a5cea3c4f3a0eb2663b67370258279a9716"
+}

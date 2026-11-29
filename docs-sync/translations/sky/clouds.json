@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "a65a2242f374654bdb98cb1767930f13794dd473029cecdfd3d17695dd4ad46c",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/sky/clouds.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "a948103e5109",
+      "translationHash": "8b3cbed65117bf6530f1bcf4cd55b586f81e4a0fea4d5bb76d645b3bf9c4e0ae"
+    }
+  ],
+  "translationFile": "content/docs/sky/clouds.md",
+  "translationHash": "899287471e68c7907c7cc1aed776c215260b4fa4479b5bd3a9033da969754ab4"
+}

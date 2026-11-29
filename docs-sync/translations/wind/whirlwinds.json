@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "1c37a7a24abe0c0ae4833df27f3bba389837328a39b2293d30ea8a7de8e3a5b4",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/wind/whirlwinds.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "edc8e181a865",
+      "translationHash": "2421b930a64de56544baa6fe47c4b8fe6c999f7154a3e860f80c5528a277b1d6"
+    }
+  ],
+  "translationFile": "content/docs/wind/whirlwinds.md",
+  "translationHash": "5afb268550af474019d54123aac270d19617a9b505ab0fa315e77cef13dcbbac"
+}

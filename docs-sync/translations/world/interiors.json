@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "7d17be8e4f0b8e44186dcd32b9ad3dd7f92adc703d4bc246aab391abc0ce6933",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/world/interiors.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "9b92d2e9764b",
+      "translationHash": "51412699d971d3ab5ef05fd728c8cf5ba03a728f67ec49fe00304fd76c8a2755"
+    }
+  ],
+  "translationFile": "content/docs/world/interiors.md",
+  "translationHash": "602d966a6b202abaf82876b8752ca7d6df940930c6381a77714207623d1f360a"
+}

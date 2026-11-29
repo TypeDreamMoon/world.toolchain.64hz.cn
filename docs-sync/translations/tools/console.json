@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "ddfc7e15ca03f8abfe3617f133db4e1f68c3f63727d09b25d5689dc090881f37",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/tools/console.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "0d5ffbf93e10",
+      "translationHash": "4e92509c6cb783826eea4dd9fad12e19388f6af49b71344eebb80ff5d8738ae8"
+    }
+  ],
+  "translationFile": "content/docs/tools/console.md",
+  "translationHash": "7e06053b83d095d16afc6c92f4d37507a745b707035b6aa3f6ec5bbbf0f6b140"
+}

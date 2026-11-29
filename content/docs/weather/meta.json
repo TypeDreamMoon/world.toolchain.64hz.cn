@@ -1,0 +1,12 @@
+{
+  "title": "天气",
+  "pages": [
+    "index",
+    "fog",
+    "precipitation",
+    "storms",
+    "climate",
+    "radar",
+    "sound"
+  ]
+}

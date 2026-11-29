@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "c9ee4f80af500bac799a7ee4e41209e49c81adbe5f6a056b73a627bf1f1e6288",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/contributing/architecture.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "79477a795133",
+      "translationHash": "47a3d520f763be073db31beefc587d9ae6db1086af6e1751b661ec68ba4eac4b"
+    }
+  ],
+  "translationFile": "content/docs/plugin/architecture.md",
+  "translationHash": "d851ca7f4c0c4972fc9a2c7a7908ac12dd7c712fc09a98da6e329eb645b8b8c8"
+}

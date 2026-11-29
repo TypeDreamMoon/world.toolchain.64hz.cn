@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "b1b5be0ff25be490cec734cdc306d03e920c6908888ab1a38268069bd2afe829",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/weather/index.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "eb5cc5c3c375",
+      "translationHash": "995f683a129501793c685691d03c8db73f55fc26d35e549c98ed021c43507f20"
+    }
+  ],
+  "translationFile": "content/docs/weather/index.md",
+  "translationHash": "3d2393509dcfde7b5dd17e6124f3d12931d1f86c2cda547ab437394e1d604068"
+}

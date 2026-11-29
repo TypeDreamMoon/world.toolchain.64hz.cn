@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "8a636cfa96a2f5c3209f60dbe5179b9fa7d13e055a1854a66127fef6ba63e31a",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/weather/fog.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "5002ab91bb4d",
+      "translationHash": "2a0784591d99696ba8571b983000e111a4c1ebbec27a696279655f44e47b9c76"
+    }
+  ],
+  "translationFile": "content/docs/weather/fog.md",
+  "translationHash": "adf63e52ab13b1aa6920590404a63da8ba614c87e34219d1c0f986361a1b913d"
+}

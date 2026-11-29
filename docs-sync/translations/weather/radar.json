@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "08e1f38e9a2241a66e6cf45ca51d208cbe82341c30dbbb9deffa0d5f3b7311c3",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/weather/radar.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "16b77b50aaab",
+      "translationHash": "24b51dd42a14363e40e95265987623066d3994f001b9787e3ec5e6a11c0d03aa"
+    }
+  ],
+  "translationFile": "content/docs/weather/radar.md",
+  "translationHash": "c03c01c4e4720c763fb64ffd2d0e7f56307843f0440cfc903faa6364cb2defcc"
+}

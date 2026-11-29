@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "4e4881d09b89b52730f387f4d08666272d066a81eac629383736db40a8f50832",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/world/clock.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "3f565ab7f43c",
+      "translationHash": "50c1c24cac553b41a0ca0fdef283072ed91606eff46adec817d13d5fe903f8bb"
+    }
+  ],
+  "translationFile": "content/docs/world/clock.md",
+  "translationHash": "54ef5883619bf8d1e3cbfff744cd39477677fb7444c66c882cf0d0ebf3f8fc97"
+}

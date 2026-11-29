@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "3fe689f0e418ea6c7b67cff835292ac1b70dc009118176139a083980ff93caca",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/sky/night.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "64e9d69200f6",
+      "translationHash": "aa0d3a33dee346dc0424aa440f3ca0e306252c923f2ca140ae90874616c07d3f"
+    }
+  ],
+  "translationFile": "content/docs/sky/night.md",
+  "translationHash": "a26f2c2affa28128e3b69de2b0ecda844b83c9b50f6e1364578c1365ff95727f"
+}

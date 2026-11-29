@@ -1,0 +1,390 @@
+{
+  "version": 1,
+  "repository": "TypeDreamMoon/DreamDynamicWorld",
+  "branch": "dev",
+  "tool": "0.3.2",
+  "stripLeadingTitle": true,
+  "titleSource": "plugin",
+  "siteOnly": [],
+  "pages": [
+    {
+      "id": "index",
+      "sources": [
+        {
+          "path": "Docs/index.md"
+        }
+      ],
+      "format": "md",
+      "title": "Overview",
+      "description": "A world clock, sky, weather, surfaces, water, sound, atmosphere and wind for Unreal Engine 5.8, sharing one model on the CPU and the GPU."
+    },
+    {
+      "id": "plugin/architecture",
+      "sources": [
+        {
+          "path": "Docs/contributing/architecture.md"
+        }
+      ],
+      "format": "md",
+      "title": "Architecture",
+      "description": "The shared models, the parameter collection and the source layout."
+    },
+    {
+      "id": "sky/atmosphere",
+      "sources": [
+        {
+          "path": "Docs/atmosphere.md"
+        }
+      ],
+      "format": "md",
+      "title": "Atmosphere",
+      "description": "One physical model of the air for the sky, its light and the aerial perspective."
+    },
+    {
+      "id": "sky/cloud-volumes",
+      "sources": [
+        {
+          "path": "Docs/sky/cloud-volumes.md"
+        }
+      ],
+      "format": "md",
+      "title": "Cloud volumes",
+      "description": "Local volumetric clouds placed in a level: a mesh or primitives become a cloud you can fly through and carve holes in, in toon, realistic and painted looks."
+    },
+    {
+      "id": "sky/clouds",
+      "sources": [
+        {
+          "path": "Docs/sky/clouds.md"
+        }
+      ],
+      "format": "md",
+      "title": "Sky clouds",
+      "description": "The sky cloud renderer, its three looks, the cloud field and tones, funnel clouds and flat clouds."
+    },
+    {
+      "id": "sky/index",
+      "sources": [
+        {
+          "path": "Docs/sky/index.md"
+        }
+      ],
+      "format": "md",
+      "title": "Sky",
+      "description": "The sky actor, its style, the sky light and per-level overrides."
+    },
+    {
+      "id": "sky/modifiers",
+      "sources": [
+        {
+          "path": "Docs/sky/modifiers.md"
+        }
+      ],
+      "format": "md",
+      "title": "Sky modifiers and conditions",
+      "description": "Changes to the sky that come and go, and post processes blended in by condition."
+    },
+    {
+      "id": "sky/night",
+      "sources": [
+        {
+          "path": "Docs/sky/night.md"
+        }
+      ],
+      "format": "md",
+      "title": "Night sky",
+      "description": "Aurora, stars, the moon, the Milky Way, eclipses, meteors and noctilucent clouds."
+    },
+    {
+      "id": "sky/optics",
+      "sources": [
+        {
+          "path": "Docs/sky/optics.md"
+        }
+      ],
+      "format": "md",
+      "title": "Light and optics",
+      "description": "Light shafts, lens flare, rain and frost on the lens, heat haze, rainbows and halos."
+    },
+    {
+      "id": "start/setup",
+      "sources": [
+        {
+          "path": "Docs/getting-started/setup.md"
+        }
+      ],
+      "format": "md",
+      "title": "Setup",
+      "description": "Enable the plugin, run the Setup commandlet and place the actors."
+    },
+    {
+      "id": "surfaces/index",
+      "sources": [
+        {
+          "path": "Docs/surfaces/index.md"
+        }
+      ],
+      "format": "md",
+      "title": "Surfaces",
+      "description": "Wetness, puddles, snow, dust, ice and hail the weather leaves, on the CPU and in the surface maps."
+    },
+    {
+      "id": "surfaces/interaction",
+      "sources": [
+        {
+          "path": "Docs/surfaces/interaction.md"
+        }
+      ],
+      "format": "md",
+      "title": "Masks, eaves and footprints",
+      "description": "Mask brushes, roof captures, drip lines, footprints and water underfoot."
+    },
+    {
+      "id": "surfaces/materials",
+      "sources": [
+        {
+          "path": "Docs/surfaces/materials.md"
+        }
+      ],
+      "format": "md",
+      "title": "Surface materials and glass",
+      "description": "Material functions for props, terrain, toon surfaces and window and vehicle glass."
+    },
+    {
+      "id": "surfaces/water",
+      "sources": [
+        {
+          "path": "Docs/water.md"
+        }
+      ],
+      "format": "md",
+      "title": "Water",
+      "description": "Water bodies whose level and turbidity follow the rain, caustics and floods."
+    },
+    {
+      "id": "tools/console",
+      "sources": [
+        {
+          "path": "Docs/tools/console.md"
+        }
+      ],
+      "format": "md",
+      "title": "Console commands",
+      "description": "Every console command and variable of the plugin, by prefix."
+    },
+    {
+      "id": "tools/editor",
+      "sources": [
+        {
+          "path": "Docs/tools/editor.md"
+        }
+      ],
+      "format": "md",
+      "title": "Editor tools",
+      "description": "The Dream World toolbar menu, cloud painting and configs."
+    },
+    {
+      "id": "tools/showcase",
+      "sources": [
+        {
+          "path": "Docs/tools/showcase.md"
+        }
+      ],
+      "format": "md",
+      "title": "Showcase and test levels",
+      "description": "The showcase level, the gameplay showcase and each subsystem's test level."
+    },
+    {
+      "id": "tools/tests",
+      "sources": [
+        {
+          "path": "Docs/tools/tests.md"
+        }
+      ],
+      "format": "md",
+      "title": "Tests and tools",
+      "description": "The automation tests, the test host and the measuring scripts."
+    },
+    {
+      "id": "weather/climate",
+      "sources": [
+        {
+          "path": "Docs/weather/climate.md"
+        }
+      ],
+      "format": "md",
+      "title": "Temperature, climate and characters",
+      "description": "Temperature volumes, Köppen climates and a character's weather status."
+    },
+    {
+      "id": "weather/fog",
+      "sources": [
+        {
+          "path": "Docs/weather/fog.md"
+        }
+      ],
+      "format": "md",
+      "title": "Fog",
+      "description": "Fog banks, wind fog, terrain fog and the marched ground fog."
+    },
+    {
+      "id": "weather/index",
+      "sources": [
+        {
+          "path": "Docs/weather/index.md"
+        }
+      ],
+      "format": "md",
+      "title": "Weather",
+      "description": "Channels, schedules, zones, queries, shelters, lightning, rain and snow."
+    },
+    {
+      "id": "weather/precipitation",
+      "sources": [
+        {
+          "path": "Docs/weather/precipitation.md"
+        }
+      ],
+      "format": "md",
+      "title": "Precipitation, dust and debris",
+      "description": "Rain, freezing rain, snow, sleet and hail, the dust layer and a dust storm's sky."
+    },
+    {
+      "id": "weather/radar",
+      "sources": [
+        {
+          "path": "Docs/weather/radar.md"
+        }
+      ],
+      "format": "md",
+      "title": "Radar and HUD widgets",
+      "description": "A weather radar texture and the clock and weather widgets."
+    },
+    {
+      "id": "weather/sound",
+      "sources": [
+        {
+          "path": "Docs/sound.md"
+        }
+      ],
+      "format": "md",
+      "title": "Sound",
+      "description": "Weather voices, thunder, walls and roofs, and ambiences."
+    },
+    {
+      "id": "weather/storms",
+      "sources": [
+        {
+          "path": "Docs/weather/storms.md"
+        }
+      ],
+      "format": "md",
+      "title": "Storms and painted cloud cover",
+      "description": "Moving storms, storms that come by themselves, and cloud cover painted by hand."
+    },
+    {
+      "id": "wind/debugging",
+      "sources": [
+        {
+          "path": "Docs/wind/debugging.md"
+        }
+      ],
+      "format": "md",
+      "title": "Wind debug views",
+      "description": "Overrides, the arrow field, slices and the global distance field."
+    },
+    {
+      "id": "wind/index",
+      "sources": [
+        {
+          "path": "Docs/wind/index.md"
+        }
+      ],
+      "format": "md",
+      "title": "Wind",
+      "description": "The wind's layers and setup, and reading it in materials, Niagara and gameplay."
+    },
+    {
+      "id": "wind/performance",
+      "sources": [
+        {
+          "path": "Docs/wind/performance.md"
+        }
+      ],
+      "format": "md",
+      "title": "Wind performance",
+      "description": "World Position Offset, shadows, Lumen and what the wind costs."
+    },
+    {
+      "id": "wind/terrain-and-fluid",
+      "sources": [
+        {
+          "path": "Docs/wind/terrain-and-fluid.md"
+        }
+      ],
+      "format": "md",
+      "title": "Terrain map and wind fluid",
+      "description": "Wind shadows from the runtime and baked terrain maps, and the fluid round walls."
+    },
+    {
+      "id": "wind/whirlwinds",
+      "sources": [
+        {
+          "path": "Docs/wind/whirlwinds.md"
+        }
+      ],
+      "format": "md",
+      "title": "Whirlwinds",
+      "description": "Dust devils and tornadoes: their wind, dust and funnels, and the spawner."
+    },
+    {
+      "id": "world/clock",
+      "sources": [
+        {
+          "path": "Docs/world/clock.md"
+        }
+      ],
+      "format": "md",
+      "title": "World clock",
+      "description": "World time, the sun and the moon, calendars, events and the shared render targets."
+    },
+    {
+      "id": "world/interiors",
+      "sources": [
+        {
+          "path": "Docs/world/interiors.md"
+        }
+      ],
+      "format": "md",
+      "title": "Indoors, rooms and portals",
+      "description": "The view probe, and rooms with doors and windows for the light, the sound, the weather and the wind."
+    },
+    {
+      "id": "world/quality",
+      "sources": [
+        {
+          "path": "Docs/quality.md"
+        }
+      ],
+      "format": "md",
+      "title": "Quality levels",
+      "description": "How each feature follows the engine's scalability, and what each level costs."
+    },
+    {
+      "id": "world/sequencer",
+      "sources": [
+        {
+          "path": "Docs/sequencer.md"
+        }
+      ],
+      "format": "md",
+      "title": "Sequencer and offline renders",
+      "description": "Time of day and weather tracks, and the cinematic mode for Movie Render Queue."
+    }
+  ],
+  "exclude": [
+    "Docs/README.md",
+    "Docs/wind-field-research.md"
+  ],
+  "siteUrl": "https://world.toolchain.64hz.cn"
+}

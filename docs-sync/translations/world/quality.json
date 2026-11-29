@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "67abfe4d05fd9689690f4f44e2069f995fcd003cb5e7019271414cb03443070f",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/quality.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "3a376d774f51",
+      "translationHash": "d7c53a26b3bf55a8cac96334cee08dca82c8b792835eb4087944320dfa2bd074"
+    }
+  ],
+  "translationFile": "content/docs/world/quality.md",
+  "translationHash": "74dc94c251aad03fc7665821bf214b448ea4bb82d0b3c2b73c979be7d7c4cc3c"
+}

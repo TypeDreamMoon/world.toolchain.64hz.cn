@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "f46e844bfcc37da2bac519a06637553592267ff7d3c12d034b484b3243af7be8",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/wind/index.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "ffcfa6118781",
+      "translationHash": "0a7087156929a8aed8c82851e2891372169d8393dd04bbc307e0121194a36203"
+    }
+  ],
+  "translationFile": "content/docs/wind/index.md",
+  "translationHash": "e9dab5394b02bc8efaa3a55fb2b3af9aef66bee09454720d2348d8b37602dd80"
+}

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "f86920a031a041f29a4870f97059d36c1c55dc99f78aa4e010dd1187d3147074",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/surfaces/interaction.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "ea03a467c775",
+      "translationHash": "fad7396efa4d67bc891286579da0467d2000ec69099e8c8e8ac7c447ba4bc001"
+    }
+  ],
+  "translationFile": "content/docs/surfaces/interaction.md",
+  "translationHash": "8ccf3082dbb911840c6586aaa04d7de8060c01cfadc5c5f2efd22faa5369187d"
+}

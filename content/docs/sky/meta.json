@@ -1,0 +1,12 @@
+{
+  "title": "天空",
+  "pages": [
+    "index",
+    "clouds",
+    "cloud-volumes",
+    "night",
+    "optics",
+    "modifiers",
+    "atmosphere"
+  ]
+}

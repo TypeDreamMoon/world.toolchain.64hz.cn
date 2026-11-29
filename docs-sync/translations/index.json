@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "fd143dd4811baabaf0105cb728ef373d5ca28791487faa663190cfa5c4011480",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/index.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "0e7257298544",
+      "translationHash": "27244382031ee1da0d70498ea164193ce9b67d1d3e25a99f6860d469bff2b3b6"
+    }
+  ],
+  "translationFile": "content/docs/index.md",
+  "translationHash": "82d3814dfce0de98db0019a1f9cc223bf12d57a5471f11c1dfed17417237e85a"
+}

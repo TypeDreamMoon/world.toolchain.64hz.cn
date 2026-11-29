@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "8c68b470ae81a465956f0b3e85efc35972854470e3de804099ad5c48e7209b43",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/getting-started/setup.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "bf6466857f6e",
+      "translationHash": "b74b3735e969c2e9a9b521511cc32c6d24d3c35c694116e36527b906c4cc2363"
+    }
+  ],
+  "translationFile": "content/docs/start/setup.md",
+  "translationHash": "4b379bed70f33abba55b84d08ed8aa5a0125376a73cf9132dc99d416e770561f"
+}

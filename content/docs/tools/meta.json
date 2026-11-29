@@ -1,0 +1,9 @@
+{
+  "title": "工具",
+  "pages": [
+    "editor",
+    "showcase",
+    "console",
+    "tests"
+  ]
+}

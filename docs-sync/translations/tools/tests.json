@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "c4b1bed58852af53bd7f76f456aa41a8cf4531fbd2e6d822770976d38c64428c",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/tools/tests.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "b138651df096",
+      "translationHash": "884cf80225fc596ab6dba3284630d922ca10839deb8cfb85feaf6537a8e2c61b"
+    }
+  ],
+  "translationFile": "content/docs/tools/tests.md",
+  "translationHash": "5158cc19356636b54f08ec374fcb301627936be2d77194b3d893af81742facfd"
+}

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "8f4713b64748b7685de229c5d1b290b0260f700f3023d55a831d63e8d9d0f86a",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/surfaces/materials.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "362d2528ffdc",
+      "translationHash": "e55fa7ac992f9d7550cdd30630036f8fbffad72c8251c7807b5f189356389bd9"
+    }
+  ],
+  "translationFile": "content/docs/surfaces/materials.md",
+  "translationHash": "2dfae8fa92e0b7e7de465265210c3b9cb3b47d2454724f9e256c5c8d839e8c64"
+}

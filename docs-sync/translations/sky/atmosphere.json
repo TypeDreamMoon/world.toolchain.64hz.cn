@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "ba7960d3e833bce05594b63a0b5265517c40d38ad908e9814e7311d0ccdeea6e",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/atmosphere.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "88fd76641957",
+      "translationHash": "f13d15962f608e9aecd0abef5408d0e0f18d48936708fc3896063204e6b455b8"
+    }
+  ],
+  "translationFile": "content/docs/sky/atmosphere.md",
+  "translationHash": "2197d2c936b5563ba72529ecbe49bb4599e1a17760dc19b7f79f4667f214ea66"
+}

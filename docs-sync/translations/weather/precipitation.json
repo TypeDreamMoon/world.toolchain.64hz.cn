@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "8d1caa6d0322ee9f8c26a6492cd0485c1977e8c27f1631e25da68b00b80086d3",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/weather/precipitation.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "69d275399ca8",
+      "translationHash": "2efd028967c3477c8e6983410b80a6b2bdabef6f4969a81a7db98e8af741bc02"
+    }
+  ],
+  "translationFile": "content/docs/weather/precipitation.md",
+  "translationHash": "43acc6c96aec1e13820764301f1127ad06957b716657e6d1772597963031cf24"
+}

@@ -1,0 +1,757 @@
+{
+  "version": 1,
+  "repository": "TypeDreamMoon/DreamDynamicWorld",
+  "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "workingTree": false,
+  "translationSnapshotHash": "f2cdf2cfcccf9001f3e4fe4e9b9f1eb9571aa277d638c715bfb400915e8daca2",
+  "pages": {
+    "index": {
+      "hash": "fd143dd4811baabaf0105cb728ef373d5ca28791487faa663190cfa5c4011480",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/index.en.md",
+      "outputHash": "457c68495fc51b75d895be353479fbfc0d5f7a00392727952e8c3f412a0cdf25",
+      "locale": "en",
+      "format": "md",
+      "title": "Overview",
+      "sources": [
+        {
+          "path": "Docs/index.md",
+          "hash": "dca8dd82f10f7e0db29f70f676d33dcc94d9f12aee6043c3f52777fa1d2ef840"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/index.md",
+        "record": "docs-sync/translations/index.json",
+        "outputHash": "82d3814dfce0de98db0019a1f9cc223bf12d57a5471f11c1dfed17417237e85a",
+        "bodyHash": "d9f754455b2688388a33363cf66369a53bd6ff307945e85a2bd5395a266ffc2f"
+      }
+    },
+    "plugin/architecture": {
+      "hash": "c9ee4f80af500bac799a7ee4e41209e49c81adbe5f6a056b73a627bf1f1e6288",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/plugin/architecture.en.md",
+      "outputHash": "781b723f9e96ef564b9159430e0aa19723421a49685a460089cf6df1192f14eb",
+      "locale": "en",
+      "format": "md",
+      "title": "Architecture",
+      "sources": [
+        {
+          "path": "Docs/contributing/architecture.md",
+          "hash": "ef4dd775a654fd02f83a3da8fd9250d579db3a212033d4c1461ebd8e20752db0"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/plugin/architecture.md",
+        "record": "docs-sync/translations/plugin/architecture.json",
+        "outputHash": "d851ca7f4c0c4972fc9a2c7a7908ac12dd7c712fc09a98da6e329eb645b8b8c8",
+        "bodyHash": "9b15434e878101839cd587d21f250b2785f34e2eb4ae62063d0186bed391b73a"
+      }
+    },
+    "sky/atmosphere": {
+      "hash": "ba7960d3e833bce05594b63a0b5265517c40d38ad908e9814e7311d0ccdeea6e",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/sky/atmosphere.en.md",
+      "outputHash": "8a13e84d5586c5c3311950e800e7f468578bc20d06a698388ffb04c29e0262e4",
+      "locale": "en",
+      "format": "md",
+      "title": "Atmosphere",
+      "sources": [
+        {
+          "path": "Docs/atmosphere.md",
+          "hash": "94956294c7031bff726bee078c9b08e986d731da7018869838caf252faa1be91"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/sky/atmosphere.md",
+        "record": "docs-sync/translations/sky/atmosphere.json",
+        "outputHash": "2197d2c936b5563ba72529ecbe49bb4599e1a17760dc19b7f79f4667f214ea66",
+        "bodyHash": "6ff8020aa6bdd033004c8169d50a424b4316458f490897ea65e281549ccab04b"
+      }
+    },
+    "sky/cloud-volumes": {
+      "hash": "3ddeb27c85af5b4836c1f628befee82120f3d5fabe35904fe0bbf478ade3222a",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/sky/cloud-volumes.en.md",
+      "outputHash": "54d089ff2eb02912a9030a3f726115983a3d8b2655631ba3ca7d3834d33b1f99",
+      "locale": "en",
+      "format": "md",
+      "title": "Cloud volumes",
+      "sources": [
+        {
+          "path": "Docs/sky/cloud-volumes.md",
+          "hash": "206e0622b5c300209e44403ea6ccc5d6bc81ea7e8e59b00008023f8a71ca823c"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/sky/cloud-volumes.md",
+        "record": "docs-sync/translations/sky/cloud-volumes.json",
+        "outputHash": "cb7c68b48cb61d74e3a4aab9ab6d7a62d1f5d1fc67b35a3f1367c8a8c58a9c74",
+        "bodyHash": "8ee18ea0d5e0431fe54e9971e4b4d43de7af9a6447673cbb2e8868062d13f656"
+      }
+    },
+    "sky/clouds": {
+      "hash": "a65a2242f374654bdb98cb1767930f13794dd473029cecdfd3d17695dd4ad46c",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/sky/clouds.en.md",
+      "outputHash": "306269a020288c620784c4215b60f9507592a77d61f5779bb78313c3d8f4d40a",
+      "locale": "en",
+      "format": "md",
+      "title": "Sky clouds",
+      "sources": [
+        {
+          "path": "Docs/sky/clouds.md",
+          "hash": "1ef42d39477d324aff18bdd3b3eafcdb934aa2dbaee78e7a324de8ec50535bbb"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/sky/clouds.md",
+        "record": "docs-sync/translations/sky/clouds.json",
+        "outputHash": "899287471e68c7907c7cc1aed776c215260b4fa4479b5bd3a9033da969754ab4",
+        "bodyHash": "ac58431c0564ece0ccdf0ed77e4d5f6d35d9db7bc235386c097db627b18d0002"
+      }
+    },
+    "sky/index": {
+      "hash": "88139f0221eca1ecf67f9ea0faf109fbcd8343bc03e2e52264d7fbc7ac3b9e97",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/sky/index.en.md",
+      "outputHash": "230301a6a77907bb46ebefc14e0f0886cbdf40d95c7bcf5d88386384b9d4958b",
+      "locale": "en",
+      "format": "md",
+      "title": "Sky",
+      "sources": [
+        {
+          "path": "Docs/sky/index.md",
+          "hash": "a2e9b2987cf33a4acc9dd00d7c9b54ab72634bf458cb18c3aa49cc7fdf3f4cf9"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/sky/index.md",
+        "record": "docs-sync/translations/sky/index.json",
+        "outputHash": "b2b1016f0b4be15674c1c394a389859fcd368e8963fb2cd6a27c0309f53f855f",
+        "bodyHash": "9d5348427abc7f0409404ab048f907f9794751c2802e6c23dcfebd197ea135ea"
+      }
+    },
+    "sky/modifiers": {
+      "hash": "cbada2150e1c8f9a7f0121bdfb2273f58602a641c56dd0abb72d6cfca3908ed7",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/sky/modifiers.en.md",
+      "outputHash": "e901f1d92a16db51ee9e5776ba80bd642d0595761c117b8c1137de68d9cba360",
+      "locale": "en",
+      "format": "md",
+      "title": "Sky modifiers and conditions",
+      "sources": [
+        {
+          "path": "Docs/sky/modifiers.md",
+          "hash": "a815d260192f1622d4d322b8cd38ba4af79708dc300120a857cc7f960b679397"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/sky/modifiers.md",
+        "record": "docs-sync/translations/sky/modifiers.json",
+        "outputHash": "76a87b32befa002e210de131124541a27659af135a677749f09a5f0d69c5c4f5",
+        "bodyHash": "e4dc578a0f5e215d065f0e1a3b1d38a6f8518ef7bdec8c7c8b5d707c3d32fe47"
+      }
+    },
+    "sky/night": {
+      "hash": "3fe689f0e418ea6c7b67cff835292ac1b70dc009118176139a083980ff93caca",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/sky/night.en.md",
+      "outputHash": "f0ff4bdbed4ebb644ee2ecf76f91ee22d95ab4eda100a5df8319034664bdab82",
+      "locale": "en",
+      "format": "md",
+      "title": "Night sky",
+      "sources": [
+        {
+          "path": "Docs/sky/night.md",
+          "hash": "2eb92be02360fd3889f1d5bfb03e7afe99cd71ef0228c73cae29a4f7da3567ed"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/sky/night.md",
+        "record": "docs-sync/translations/sky/night.json",
+        "outputHash": "a26f2c2affa28128e3b69de2b0ecda844b83c9b50f6e1364578c1365ff95727f",
+        "bodyHash": "1d1f30aaa20da92e98c3baa8ee2a564526678e52b07e430d887b97c4d5ccb939"
+      }
+    },
+    "sky/optics": {
+      "hash": "fb2f72481bcd7134cdd8b9c8939584b85b296e1ed15ea20f9ab000761febb85e",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/sky/optics.en.md",
+      "outputHash": "a1bf04b2b2c9d51e831673aceba375bbfd7b1153cbcf329761842b12af3685a8",
+      "locale": "en",
+      "format": "md",
+      "title": "Light and optics",
+      "sources": [
+        {
+          "path": "Docs/sky/optics.md",
+          "hash": "a459e601d97ed5eab6f8e3d1c2e4a127ba856057c9b7ee23c3fd6bcc570d1489"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/sky/optics.md",
+        "record": "docs-sync/translations/sky/optics.json",
+        "outputHash": "0121bfee5a3a7b4c517bee9ea5887509308c8efb6c8373655745490f94460d54",
+        "bodyHash": "cff5aad1c63e621ed6f71ecd56c253d63922eb1b9efd7a1acd97e213d80c5a2d"
+      }
+    },
+    "start/setup": {
+      "hash": "8c68b470ae81a465956f0b3e85efc35972854470e3de804099ad5c48e7209b43",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/start/setup.en.md",
+      "outputHash": "516fa3f885742cd71828cdcadea6e944a168a1adacac7bc135731b4d688139a5",
+      "locale": "en",
+      "format": "md",
+      "title": "Setup",
+      "sources": [
+        {
+          "path": "Docs/getting-started/setup.md",
+          "hash": "b8958f4868a8bb61fcada15d796a84ed896c47171f3eabde4be3260ef21c09c8"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/start/setup.md",
+        "record": "docs-sync/translations/start/setup.json",
+        "outputHash": "4b379bed70f33abba55b84d08ed8aa5a0125376a73cf9132dc99d416e770561f",
+        "bodyHash": "92c806c8cdb7372e4d15fc6031f9b2e8f68294d3dbef462e860cd0e70a0d2324"
+      }
+    },
+    "surfaces/index": {
+      "hash": "71322a2398d37e7bd2425ef71e48651c980b44f32ab11a03cc83147d42aedfc6",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/surfaces/index.en.md",
+      "outputHash": "a381805cba25b1fd1fdb4a09830b4d2b8bb525c3ffb178aa30d8911efd71d92a",
+      "locale": "en",
+      "format": "md",
+      "title": "Surfaces",
+      "sources": [
+        {
+          "path": "Docs/surfaces/index.md",
+          "hash": "ab6388021d9e132a3fed10cb552ba7f42003fb8510dde124a49520eb78326a5d"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/surfaces/index.md",
+        "record": "docs-sync/translations/surfaces/index.json",
+        "outputHash": "a4c52e539a770316c5d1d3ccefcac0e25a28bdf1b5db0c71a1825f5bfea4775d",
+        "bodyHash": "ade55462fb1293c8ac09347033243c0f2d08a1696e295d1dfba152823b4faf60"
+      }
+    },
+    "surfaces/interaction": {
+      "hash": "f86920a031a041f29a4870f97059d36c1c55dc99f78aa4e010dd1187d3147074",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/surfaces/interaction.en.md",
+      "outputHash": "49508598912fb4953ce198a03647fbaf17d89bf167c9c786a969c6983a66abb4",
+      "locale": "en",
+      "format": "md",
+      "title": "Masks, eaves and footprints",
+      "sources": [
+        {
+          "path": "Docs/surfaces/interaction.md",
+          "hash": "a8a9b3337cf57dcbea7950696273dbf3b46f715f326c72acb61f10abe5225f0b"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/surfaces/interaction.md",
+        "record": "docs-sync/translations/surfaces/interaction.json",
+        "outputHash": "8ccf3082dbb911840c6586aaa04d7de8060c01cfadc5c5f2efd22faa5369187d",
+        "bodyHash": "e548096a2775e65a922f20862ac60267f85090858effd61392bf51b1e54a5423"
+      }
+    },
+    "surfaces/materials": {
+      "hash": "8f4713b64748b7685de229c5d1b290b0260f700f3023d55a831d63e8d9d0f86a",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/surfaces/materials.en.md",
+      "outputHash": "b2ae88b938f0b04f75124b1973256b22b89bda4c6443f2e73c0e1771b0d03478",
+      "locale": "en",
+      "format": "md",
+      "title": "Surface materials and glass",
+      "sources": [
+        {
+          "path": "Docs/surfaces/materials.md",
+          "hash": "7cc59b05bfdd1e47021188b51eac5f2b8969907cd1e13f1af7c38f6cf0ccba1f"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/surfaces/materials.md",
+        "record": "docs-sync/translations/surfaces/materials.json",
+        "outputHash": "2dfae8fa92e0b7e7de465265210c3b9cb3b47d2454724f9e256c5c8d839e8c64",
+        "bodyHash": "e988331fc1847eaa0ede5cc97b348183fe9a4fed78de3222b04597640c8a6c41"
+      }
+    },
+    "surfaces/water": {
+      "hash": "5334540e9e99dcb5985ab2092b4df47298a215b55376af602707c8665273744a",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/surfaces/water.en.md",
+      "outputHash": "2f1da1962b98345b7c2dbebfabea5d0d72422358a224189fb24cb534371c7f4b",
+      "locale": "en",
+      "format": "md",
+      "title": "Water",
+      "sources": [
+        {
+          "path": "Docs/water.md",
+          "hash": "320a4701730858ea0b60ea4c88ef7d7ef7da785cb66938ef2ff46169f197a704"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/surfaces/water.md",
+        "record": "docs-sync/translations/surfaces/water.json",
+        "outputHash": "9f13a9430128abfab9e1bebcd29e1a5f1237f88d9e8db48ad2220f249064488e",
+        "bodyHash": "fe9a85adbabc1daa2c2ce04d8ad47be9d854ea2cc3d16d978c47988eb0da7391"
+      }
+    },
+    "tools/console": {
+      "hash": "ddfc7e15ca03f8abfe3617f133db4e1f68c3f63727d09b25d5689dc090881f37",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/tools/console.en.md",
+      "outputHash": "b2e3e192a96aa6f1310adfa20743ab8f90e86d8d7d9a6434c20469d2e35738ec",
+      "locale": "en",
+      "format": "md",
+      "title": "Console commands",
+      "sources": [
+        {
+          "path": "Docs/tools/console.md",
+          "hash": "95985fdf01190ce4bc7f88dd0a69939de417ab2f98037973543dd58ccff8571a"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/tools/console.md",
+        "record": "docs-sync/translations/tools/console.json",
+        "outputHash": "7e06053b83d095d16afc6c92f4d37507a745b707035b6aa3f6ec5bbbf0f6b140",
+        "bodyHash": "16f14996992a956f58a693f43e0394dcd7b5a8aab3fc65a2b030309c12aa62e7"
+      }
+    },
+    "tools/editor": {
+      "hash": "99bc1b5b37878a035615e012d02242716cb263c540863a830d945a21a8e2605f",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/tools/editor.en.md",
+      "outputHash": "f3b54b948b19022351ada5818ec65342684b6df559066a48cf2f7a93bc982941",
+      "locale": "en",
+      "format": "md",
+      "title": "Editor tools",
+      "sources": [
+        {
+          "path": "Docs/tools/editor.md",
+          "hash": "492a87c10eeab233e81bc2a71607a27efc6aa3882cf55c6af8c19e6e3df4060a"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/tools/editor.md",
+        "record": "docs-sync/translations/tools/editor.json",
+        "outputHash": "b69ae76a17ca3c923af62c3f5a6be98a1cd0b854f3bc8b9a81c132258049c894",
+        "bodyHash": "8f1f7085c0f5243e95adc4d87a16e0f854b4412bbdab4d5781dd2869dc95f5ae"
+      }
+    },
+    "tools/showcase": {
+      "hash": "764dfed0ce927f328f3ef97789aa6024fc648510d5ac83c1d641b6e191109c62",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/tools/showcase.en.md",
+      "outputHash": "ebf959ed3960296b3d95055be73271943cebfe333b86a73c5eaa4c9949670cb3",
+      "locale": "en",
+      "format": "md",
+      "title": "Showcase and test levels",
+      "sources": [
+        {
+          "path": "Docs/tools/showcase.md",
+          "hash": "d5af20e6b9571424754afde6e39107b831b091afa88f3bbb93829b27e5df9ac8"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/tools/showcase.md",
+        "record": "docs-sync/translations/tools/showcase.json",
+        "outputHash": "15defda8e519bbe64923e9ddf34b4df8bc9742bb00281f5dc7c3da99ff85114b",
+        "bodyHash": "80348813555240af5853d2de6b943426538ef915ae72f4c1265b15792a0f765d"
+      }
+    },
+    "tools/tests": {
+      "hash": "c4b1bed58852af53bd7f76f456aa41a8cf4531fbd2e6d822770976d38c64428c",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/tools/tests.en.md",
+      "outputHash": "48352b11aa60921652c1ec97267d3c9b41a973ec51041524980c0a0834200506",
+      "locale": "en",
+      "format": "md",
+      "title": "Tests and tools",
+      "sources": [
+        {
+          "path": "Docs/tools/tests.md",
+          "hash": "233b1b09c186623b2cef273c03258115fca65b57cda7a18af4530ea7118dee73"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/tools/tests.md",
+        "record": "docs-sync/translations/tools/tests.json",
+        "outputHash": "5158cc19356636b54f08ec374fcb301627936be2d77194b3d893af81742facfd",
+        "bodyHash": "8063d58259ab970301cdac87f046a7f376fa208ad13e305fa4abed2f6c935b44"
+      }
+    },
+    "weather/climate": {
+      "hash": "2157cd2b53d6d28a2e44137e6f42e62b1aaa71f6563e0a3dd3aa4b06c5dfaac2",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/weather/climate.en.md",
+      "outputHash": "cd26c5055fbfee02ca340d25e6e81dce1ea75f02a1ae153484e758e4770b3faa",
+      "locale": "en",
+      "format": "md",
+      "title": "Temperature, climate and characters",
+      "sources": [
+        {
+          "path": "Docs/weather/climate.md",
+          "hash": "e9d51a92f28525c4b17e67d72c52e9a203412f6fd36c31cb40ea2bb254111675"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/weather/climate.md",
+        "record": "docs-sync/translations/weather/climate.json",
+        "outputHash": "8e09d5fd184182b989b0d2838ce71ad21902a1c98be0a6a969c044f0bb9e69f6",
+        "bodyHash": "6effb6d639d33115e8f749511bdcd7269a039c9dda3adeffa92b061b155665d3"
+      }
+    },
+    "weather/fog": {
+      "hash": "8a636cfa96a2f5c3209f60dbe5179b9fa7d13e055a1854a66127fef6ba63e31a",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/weather/fog.en.md",
+      "outputHash": "c4c5bd4be1d187a3153e16ac9c853cfd4e2a54a59baff5f352ffacd4abd5036b",
+      "locale": "en",
+      "format": "md",
+      "title": "Fog",
+      "sources": [
+        {
+          "path": "Docs/weather/fog.md",
+          "hash": "2f6392645190090f3dd8ad453190a522aa2b691a8e7b1d3681b74dea4457d0ef"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/weather/fog.md",
+        "record": "docs-sync/translations/weather/fog.json",
+        "outputHash": "adf63e52ab13b1aa6920590404a63da8ba614c87e34219d1c0f986361a1b913d",
+        "bodyHash": "089b208cff69e47ddea0d4993d1667532de63c37d5140f7c080e002f71f209b3"
+      }
+    },
+    "weather/index": {
+      "hash": "b1b5be0ff25be490cec734cdc306d03e920c6908888ab1a38268069bd2afe829",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/weather/index.en.md",
+      "outputHash": "edc8cbf7026dd67c6b0982cfda7169a10c7f28ff2fbf921621e2d62fbbe7ed7f",
+      "locale": "en",
+      "format": "md",
+      "title": "Weather",
+      "sources": [
+        {
+          "path": "Docs/weather/index.md",
+          "hash": "3665a6a4cd89e240b4bb499dfa1e955504202b3d24bdf0febea128618be94126"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/weather/index.md",
+        "record": "docs-sync/translations/weather/index.json",
+        "outputHash": "3d2393509dcfde7b5dd17e6124f3d12931d1f86c2cda547ab437394e1d604068",
+        "bodyHash": "f960501cb366519b2927cd3c84154486dc733c81094a0fcdd8ef34e5962b20da"
+      }
+    },
+    "weather/precipitation": {
+      "hash": "8d1caa6d0322ee9f8c26a6492cd0485c1977e8c27f1631e25da68b00b80086d3",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/weather/precipitation.en.md",
+      "outputHash": "c0f9101e18c68164296c136cc3b321c01613ae302cd9e3dc17ca2db5df1b68f8",
+      "locale": "en",
+      "format": "md",
+      "title": "Precipitation, dust and debris",
+      "sources": [
+        {
+          "path": "Docs/weather/precipitation.md",
+          "hash": "0795e1b6b5b86cdefaec8e3a705a8401e152495b0583fbb152e9d05ddb1ac87d"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/weather/precipitation.md",
+        "record": "docs-sync/translations/weather/precipitation.json",
+        "outputHash": "43acc6c96aec1e13820764301f1127ad06957b716657e6d1772597963031cf24",
+        "bodyHash": "e606216c40a921a655876c003f536b61aedd5838bee3f78824ec239fc170e1e0"
+      }
+    },
+    "weather/radar": {
+      "hash": "08e1f38e9a2241a66e6cf45ca51d208cbe82341c30dbbb9deffa0d5f3b7311c3",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/weather/radar.en.md",
+      "outputHash": "8854fe71e304fe770ba517b0529a11b017594d3bb636828de77a303683320f91",
+      "locale": "en",
+      "format": "md",
+      "title": "Radar and HUD widgets",
+      "sources": [
+        {
+          "path": "Docs/weather/radar.md",
+          "hash": "61a3ff4ce357b7f8476e46e13a44b968c0efdc436360336058f9db8a2dc6b238"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/weather/radar.md",
+        "record": "docs-sync/translations/weather/radar.json",
+        "outputHash": "c03c01c4e4720c763fb64ffd2d0e7f56307843f0440cfc903faa6364cb2defcc",
+        "bodyHash": "92ae914feaa96dbaf1164e5c53607e2832790e775c07cf6335ca9e95867e8b78"
+      }
+    },
+    "weather/sound": {
+      "hash": "433c61ca0f61132cd251addf0783921a753c416ce6cd9abfe64cbfee3849cb80",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/weather/sound.en.md",
+      "outputHash": "2372ba7970d36f9ddf58da1d936160e4b2ae43397f1902ca0bfe1e0497410e43",
+      "locale": "en",
+      "format": "md",
+      "title": "Sound",
+      "sources": [
+        {
+          "path": "Docs/sound.md",
+          "hash": "253a313f7b3fbb8f68751902d2d91f52e6f582faf0a4e73c3fe2eda88d2766e7"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/weather/sound.md",
+        "record": "docs-sync/translations/weather/sound.json",
+        "outputHash": "cc149a99fce47774e569c60b998efa34bdcd99889b8ed6f15080da9b8f53debb",
+        "bodyHash": "1213595a762949ac7ad20cf1178010636178667ff18f2053bfba33304733635a"
+      }
+    },
+    "weather/storms": {
+      "hash": "90402c161e2597b5c20847b2c30f12bdd2be52ac5f4d4c99865a8e0b65331fd8",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/weather/storms.en.md",
+      "outputHash": "6617803229f929914ff202b1f31d76172135c2f24a2bf688d54888c13247e66d",
+      "locale": "en",
+      "format": "md",
+      "title": "Storms and painted cloud cover",
+      "sources": [
+        {
+          "path": "Docs/weather/storms.md",
+          "hash": "fac9dc11cbbdf5a26f665df6658aa2a092ffdb339ed749cb0e874f4c6c1e9127"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/weather/storms.md",
+        "record": "docs-sync/translations/weather/storms.json",
+        "outputHash": "3e7b7b57d988124166528cc8c12e7a5cea3c4f3a0eb2663b67370258279a9716",
+        "bodyHash": "ede342535d42bb7a3817af3685248cfd7d00c4fa1b3aa35449ddd78d80b8774f"
+      }
+    },
+    "wind/debugging": {
+      "hash": "69a72b84be0c7950f9bc4cc02d70f0cef92b7fdb18446671520788e196925775",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/wind/debugging.en.md",
+      "outputHash": "c41c2efd6ab66c3edd6b00446ac72d65a35ab7820811e784795a5a274337fd80",
+      "locale": "en",
+      "format": "md",
+      "title": "Wind debug views",
+      "sources": [
+        {
+          "path": "Docs/wind/debugging.md",
+          "hash": "22775f23dabd6cb29c2e56f7605cc9da7e1457421db7d4ab54ea262627f064fd"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/wind/debugging.md",
+        "record": "docs-sync/translations/wind/debugging.json",
+        "outputHash": "fa7b63d7d67eabcd564918329f6bfc73b0d1686659c4272463fe2674701ae7a0",
+        "bodyHash": "9692151530a22530419a953abb36dbb6c20e568c3a05add0b1a3a06b190ea222"
+      }
+    },
+    "wind/index": {
+      "hash": "f46e844bfcc37da2bac519a06637553592267ff7d3c12d034b484b3243af7be8",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/wind/index.en.md",
+      "outputHash": "5b8b4af578d2fac76b9351c628caa95d0ce5a2ef13e47a1e33476d67d90088ac",
+      "locale": "en",
+      "format": "md",
+      "title": "Wind",
+      "sources": [
+        {
+          "path": "Docs/wind/index.md",
+          "hash": "065e2059e7bd150453e16d387ff625288ad03d810acdcd5254480b2dfb17919e"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/wind/index.md",
+        "record": "docs-sync/translations/wind/index.json",
+        "outputHash": "e9dab5394b02bc8efaa3a55fb2b3af9aef66bee09454720d2348d8b37602dd80",
+        "bodyHash": "1ae813e2803f5945fc72709d9a7bb07ad4f0dddf487e20f2f3b91cd2fee51975"
+      }
+    },
+    "wind/performance": {
+      "hash": "e0660b77a9945e95e50991d188ae5bc205924682976f8a00ef793532670ac107",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/wind/performance.en.md",
+      "outputHash": "21b405ada23ebf2f5da2caad1e498e9a9a89ffaf7cd43b020d7ceec3d49639b4",
+      "locale": "en",
+      "format": "md",
+      "title": "Wind performance",
+      "sources": [
+        {
+          "path": "Docs/wind/performance.md",
+          "hash": "4fa392a908e856d9dc40a1089c77895291368ac2fd6fb73fd2ddaeaa1873bb0e"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/wind/performance.md",
+        "record": "docs-sync/translations/wind/performance.json",
+        "outputHash": "80e127788b0cf0447f0d471719562616fbc2493079a8f6fa81d9863f2e7b14ef",
+        "bodyHash": "fb0942010399baceac1bc850b20b2828e6fb0c0c02b5b95680cf4873d06d5d08"
+      }
+    },
+    "wind/terrain-and-fluid": {
+      "hash": "8b92c36727955f34a9ee0096a6801c655ad767f804b1d9c39d16f5c810dcbd8f",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/wind/terrain-and-fluid.en.md",
+      "outputHash": "67a3f0e4c3cdb1ffc33097e12be93ee45ec8e8b1c971e26b66e2bfdfd98d3ddf",
+      "locale": "en",
+      "format": "md",
+      "title": "Terrain map and wind fluid",
+      "sources": [
+        {
+          "path": "Docs/wind/terrain-and-fluid.md",
+          "hash": "d342517a0b99197a3ff0e3b666fc679459d998f55ffb06ae3acd2ca5459dfaf5"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/wind/terrain-and-fluid.md",
+        "record": "docs-sync/translations/wind/terrain-and-fluid.json",
+        "outputHash": "1a6cb0a67b23d725ca68f0465897267935d76c5b6ef7a41ede136fda5d50bd0a",
+        "bodyHash": "61e3aca34e0fa263c6bd49e3ee350e4d01c450ddf62c53cf59a16bc747509106"
+      }
+    },
+    "wind/whirlwinds": {
+      "hash": "1c37a7a24abe0c0ae4833df27f3bba389837328a39b2293d30ea8a7de8e3a5b4",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/wind/whirlwinds.en.md",
+      "outputHash": "a256e120b4489e62582a89bdcea078f61757d11a5b2d78f604bfec39fe94a4fd",
+      "locale": "en",
+      "format": "md",
+      "title": "Whirlwinds",
+      "sources": [
+        {
+          "path": "Docs/wind/whirlwinds.md",
+          "hash": "625978c74eaa7c8da80a8b646a299539019c6977aeafee163463cbac0718ef8e"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/wind/whirlwinds.md",
+        "record": "docs-sync/translations/wind/whirlwinds.json",
+        "outputHash": "5afb268550af474019d54123aac270d19617a9b505ab0fa315e77cef13dcbbac",
+        "bodyHash": "d23bd804c08db69acfd297e03d6e992dcf262847382ca7253e5fccc39f09788d"
+      }
+    },
+    "world/clock": {
+      "hash": "4e4881d09b89b52730f387f4d08666272d066a81eac629383736db40a8f50832",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/world/clock.en.md",
+      "outputHash": "43890a6044e5caae5d628a244378b364ea2d8198b9a7f994e184aa113faed1b6",
+      "locale": "en",
+      "format": "md",
+      "title": "World clock",
+      "sources": [
+        {
+          "path": "Docs/world/clock.md",
+          "hash": "ddf06dbf681a4b2c66c25eff5f88f9b46dcb54a8b320e03db3c1535db5635a26"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/world/clock.md",
+        "record": "docs-sync/translations/world/clock.json",
+        "outputHash": "54ef5883619bf8d1e3cbfff744cd39477677fb7444c66c882cf0d0ebf3f8fc97",
+        "bodyHash": "0ab681e4f89710617ea6401895f247568fb8a0602893c6899de804ce363eeddd"
+      }
+    },
+    "world/interiors": {
+      "hash": "7d17be8e4f0b8e44186dcd32b9ad3dd7f92adc703d4bc246aab391abc0ce6933",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/world/interiors.en.md",
+      "outputHash": "b220e0f4d79dce34d11480fe76067f7c957206f50c9a63d522c76707e542d06d",
+      "locale": "en",
+      "format": "md",
+      "title": "Indoors, rooms and portals",
+      "sources": [
+        {
+          "path": "Docs/world/interiors.md",
+          "hash": "495510d70e35dfdd2d967e8aaa403c56fa6c7fcd2512307cdc9caf655c4bc159"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/world/interiors.md",
+        "record": "docs-sync/translations/world/interiors.json",
+        "outputHash": "602d966a6b202abaf82876b8752ca7d6df940930c6381a77714207623d1f360a",
+        "bodyHash": "1b2a55e0a6ea45cbdb434bb758f5058a1e9e7f4460c4e39037a8582d5f66ca65"
+      }
+    },
+    "world/quality": {
+      "hash": "67abfe4d05fd9689690f4f44e2069f995fcd003cb5e7019271414cb03443070f",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/world/quality.en.md",
+      "outputHash": "8cd66c03ff43cd250e854a37bfcd4e85a3155948ebdd5f99aff2cbfb7ce391d0",
+      "locale": "en",
+      "format": "md",
+      "title": "Quality levels",
+      "sources": [
+        {
+          "path": "Docs/quality.md",
+          "hash": "656d16b01f752c521a4dc68ebfc89b178fdd9c9429dda3da8a70acc354792127"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/world/quality.md",
+        "record": "docs-sync/translations/world/quality.json",
+        "outputHash": "74dc94c251aad03fc7665821bf214b448ea4bb82d0b3c2b73c979be7d7c4cc3c",
+        "bodyHash": "da9359413edc282876c3f9b29c5e3f6976836b24bdecbfecdf673d1fa80f9471"
+      }
+    },
+    "world/sequencer": {
+      "hash": "4af506ac489d3c4389fc043c33796fdb963d1510711a8a7a16da7acf82657a07",
+      "revision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+      "output": "content/docs/world/sequencer.en.md",
+      "outputHash": "7b1011a340a451856cab4f97903ca7a12aa6b0d173f244667aefe8a612296e1d",
+      "locale": "en",
+      "format": "md",
+      "title": "Sequencer and offline renders",
+      "sources": [
+        {
+          "path": "Docs/sequencer.md",
+          "hash": "f226bf822b9a6635d3f846510d4ad543b808f4283ea88b9b6928e2c71012ca21"
+        }
+      ],
+      "translation": {
+        "status": "current",
+        "output": "content/docs/world/sequencer.md",
+        "record": "docs-sync/translations/world/sequencer.json",
+        "outputHash": "437a4d68039a85123daa95f8debc8aed901a03879c88eb955de7213927c07eb8",
+        "bodyHash": "d46b1f2df7c38b0b8dc2fc8de8bf82f99ac9cc6eb054c64e323e854870d3d483"
+      }
+    }
+  }
+}

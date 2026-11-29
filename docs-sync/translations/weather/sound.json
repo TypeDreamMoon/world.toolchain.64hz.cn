@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "433c61ca0f61132cd251addf0783921a753c416ce6cd9abfe64cbfee3849cb80",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/sound.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "454b1671cc27",
+      "translationHash": "1e597554176ba9a3fe487c47d8ca34e22990e4f5920d67c779e5f29c2d817a32"
+    }
+  ],
+  "translationFile": "content/docs/weather/sound.md",
+  "translationHash": "cc149a99fce47774e569c60b998efa34bdcd99889b8ed6f15080da9b8f53debb"
+}

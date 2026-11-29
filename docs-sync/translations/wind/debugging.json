@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "69a72b84be0c7950f9bc4cc02d70f0cef92b7fdb18446671520788e196925775",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/wind/debugging.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "9a279cf07360",
+      "translationHash": "c94486563ac7f2cc5f20d7390e7c774823f300830bc818e17ff102a83e249cf7"
+    }
+  ],
+  "translationFile": "content/docs/wind/debugging.md",
+  "translationHash": "fa7b63d7d67eabcd564918329f6bfc73b0d1686659c4272463fe2674701ae7a0"
+}

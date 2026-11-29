@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "status": "current",
+  "sourceHash": "71322a2398d37e7bd2425ef71e48651c980b44f32ab11a03cc83147d42aedfc6",
+  "sourceRevision": "3725011e2640e6060f21875900f59c5f8a0b53d9",
+  "sources": [
+    {
+      "path": "Docs/surfaces/index.md",
+      "alignedRevision": "e840e27d9ef8",
+      "alignedPage": "d1733ae81b3c",
+      "translationHash": "33309c88f59fc96309e6e5c795501459175bda19c30e174cad94bd6ca2ba799f"
+    }
+  ],
+  "translationFile": "content/docs/surfaces/index.md",
+  "translationHash": "a4c52e539a770316c5d1d3ccefcac0e25a28bdf1b5db0c71a1825f5bfea4775d"
+}
